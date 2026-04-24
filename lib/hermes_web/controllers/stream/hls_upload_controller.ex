@@ -20,7 +20,7 @@ defmodule HermesWeb.Stream.HlsUploadController do
     {:ok, body, _} = Plug.Conn.read_body(conn)
 
     with {:ok, _message} <- StreamManager.save_index(body, stream_key) do
-      send_resp(conn, 400, "Error uploading m3u8 file")
+      send_resp(conn, 200, "Successfully uploaded m3u8 file.")
     end
   end
 

@@ -1,13 +1,13 @@
 defmodule Hermes.Stream.StreamManager do
   @moduledoc """
   ...
-  
+
   Module responsable for saving index and .ts files.
   """
 
   @doc """
   ...
-  
+
   Saves the playlist index file into the correct dir name
 
   ## Parameter
@@ -35,7 +35,7 @@ defmodule Hermes.Stream.StreamManager do
   - body
   - stream_key: String
   - file_name: String
-  
+
   """
   def save_ts(body, stream_key, file_name) do
     path = Path.join(["priv/static/streams", stream_key, file_name])
